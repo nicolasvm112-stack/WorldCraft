@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="theme-color" content="#000000" />
+    <title>VoxelCraft</title>
+    <link rel="stylesheet" href="style.css?v=6" />
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="hud" class="hidden"></div>
+    <div id="ui" class="hidden"></div>
+    <div id="toast"></div>
+    <div id="fade"></div>
+    <noscript>Este juego necesita JavaScript.</noscript>
+    <!-- Cache-busting: bump every ?v= number on each release so phones and browsers load the new code. -->
+    <script type="importmap">
+    {
+    "imports": {
+      "./src/ambient.js": "./src/ambient.js?v=6",
+      "./src/audio.js": "./src/audio.js?v=6",
+      "./src/clouds.js": "./src/clouds.js?v=6",
+      "./src/effects.js": "./src/effects.js?v=6",
+      "./src/enchant.js": "./src/enchant.js?v=6",
+      "./src/entities.js": "./src/entities.js?v=6",
+      "./src/icons.js": "./src/icons.js?v=6",
+      "./src/legacy.js": "./src/legacy.js?v=6",
+      "./src/main.js": "./src/main.js?v=6",
+      "./src/models.js": "./src/models.js?v=6",
+      "./src/noise.js": "./src/noise.js?v=6",
+      "./src/physics.js": "./src/physics.js?v=6",
+      "./src/player.js": "./src/player.js?v=6",
+      "./src/redstone.js": "./src/redstone.js?v=6",
+      "./src/registry.js": "./src/registry.js?v=6",
+      "./src/shaders.js": "./src/shaders.js?v=6",
+      "./src/shapes.js": "./src/shapes.js?v=6",
+      "./src/structures.js": "./src/structures.js?v=6",
+      "./src/textures.js": "./src/textures.js?v=6",
+      "./src/touch.js": "./src/touch.js?v=6",
+      "./src/ui.js": "./src/ui.js?v=6",
+      "./src/vehicles.js": "./src/vehicles.js?v=6",
+      "./src/villagers.js": "./src/villagers.js?v=6",
+      "./src/world.js": "./src/world.js?v=6",
+      "./src/worldgen.js": "./src/worldgen.js?v=6",
+      "./lib/three.module.min.js": "./lib/three.module.min.js?v=r160"
+    }
+    }
+    </script>
+    <script type="module" src="src/main.js?v=6"></script>
+  </body>
+</html>
