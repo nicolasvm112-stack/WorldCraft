@@ -1,4 +1,4 @@
-# VoxelCraft
+#WorldCraft
 
 Juego de bloques en 3D para el navegador, inspirado en la jugabilidad de Minecraft y hecho desde cero con JavaScript y Three.js.
 Todas las texturas, iconos, modelos y sonidos se generan por código. No se usa ningún asset original.
